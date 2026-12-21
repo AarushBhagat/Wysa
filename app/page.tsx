@@ -64,18 +64,36 @@ export default function Home() {
     <div className="flex min-h-full flex-col">
       <AppHeader />
 
-      <main className="mx-auto w-full max-w-md flex-1 space-y-6 px-4 py-12 sm:px-6">
-        <div className="space-y-2 text-center">
-          <h1 className="text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
-            Choose a demo user
+      <main className="mx-auto w-full max-w-md flex-1 space-y-5 px-4 py-8 sm:px-6">
+        <section className="space-y-2.5 rounded-lg border border-zinc-200 bg-white p-4 sm:p-5 dark:border-zinc-800 dark:bg-zinc-900">
+          <h1 className="text-lg font-bold tracking-tight text-zinc-900 sm:text-xl dark:text-zinc-100">
+            Coach how someone thinks, without a conversation
           </h1>
-          <p className="text-sm text-zinc-600 dark:text-zinc-400">
-            Switch between coach and learner views. Demo switching replaces real
-            login in this prototype.
-          </p>
-        </div>
+          <ol className="list-inside list-decimal space-y-1 text-xs leading-5 text-zinc-600 sm:text-sm sm:leading-6 dark:text-zinc-400">
+            <li>Asha sets a case and private goals.</li>
+            <li>A learner answers, then AI asks probing questions.</li>
+            <li>Asha reviews and gives feedback.</li>
+            <li>A new case without AI checks what carried over.</li>
+          </ol>
+          <div className="pt-0.5">
+            <Link
+              href="/coach/coach-asha"
+              className="inline-flex items-center rounded-md bg-indigo-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:bg-indigo-500 dark:hover:bg-indigo-400 dark:focus-visible:outline-indigo-400"
+            >
+              Start with Asha →
+            </Link>
+          </div>
+        </section>
 
-        <section className="rounded-lg border border-zinc-200 bg-zinc-100/50 p-4 dark:border-zinc-800 dark:bg-zinc-900/50">
+        <section className="space-y-3 rounded-lg border border-zinc-200 bg-zinc-100/50 p-4 dark:border-zinc-800 dark:bg-zinc-900/50">
+          <div className="space-y-0.5">
+            <h2 className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">
+              Choose a demo user
+            </h2>
+            <p className="text-xs text-zinc-600 dark:text-zinc-400">
+              Demo switching replaces real login in this prototype.
+            </p>
+          </div>
           <Suspense
             fallback={
               <p className="py-4 text-center text-sm text-zinc-600 dark:text-zinc-400">
